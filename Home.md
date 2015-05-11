@@ -1,1 +1,1 @@
-Welcome to the mp3-browser wiki!
+Documentation for the mp3 Browser can be found on the [website](https://www.totaalsoftware.com/products/mp3-browser).
